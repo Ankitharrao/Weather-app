@@ -1,0 +1,57 @@
+.weather{
+    width: 400px;
+    box-shadow: 10px -2px 20px 2px rgba(0, 0, 0,0.5);
+    border-radius:8px;
+    color: #fff;
+    background-color: #333;
+    margin:20px auto 0 auto;
+    padding: 0 20px 20px 0;
+
+}
+.top, .bottom{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+}
+.city{
+    font-weight:600;
+    font-size: 22px;
+    line-height:1;
+    margin:0;
+    letter-spacing:1px;
+
+}
+.weather-description{
+    margin:0;
+    font-weight:400;
+    font-size:16px;
+    line-height:1;
+
+}
+.weather-icon{
+    width:100px;
+    
+}
+.temperature{
+    font-size: 70px;
+    font-weight:600;
+    letter-spacing: -5px;
+    margin:10px 0;
+}
+
+.parameter-row{
+    display:flex;
+    justify-content: space-between;
+}
+.parameter-label{
+    text-align: left;
+    font-weight: 400;
+    font-size: 14px;
+}
+.parameter-value{
+    text-align: right;
+    padding-left: 30px;
+    font-weight: 600;
+    font-size: 14px;
+}
